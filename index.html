@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Memz Culture — Fashion &amp; Accessories</title>
+<meta name="description" content="Memz Culture: African print kimono robes, kaftans, two-piece sets and statement accessories. Made to measure. Order on WhatsApp.">
+<meta name="theme-color" content="#f1ece6">
+<meta property="og:title" content="Memz Culture — Fashion & Accessories">
+<meta property="og:description" content="African print kimono robes, kaftans, two-piece sets and statement accessories. Made to measure. Order on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/video/hero-poster.jpg">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="root">
+<a class="skip" href="#app">Skip to content</a>
+<div class="bg-pattern" aria-hidden="true"></div>
+<div class="loader" id="loader" role="status" aria-label="Loading Memz Culture">
+  <div class="loader-in">
+    <img class="loader-logo" src="assets/img/logo.png" alt="Memz Culture">
+    <div class="loader-sub" aria-hidden="true">Fashion &amp; Accessories</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+</div>
+<div class="curtain" id="curtain" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#/" aria-label="Memz Culture home"><img src="assets/img/logo.png" alt="Memz Culture"></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-nav="home">Home</a><a href="#/shop" data-nav="shop">Shop</a><a href="#/collections" data-nav="collections">Collections</a><a href="#/about" data-nav="about">About</a><a href="#/contact" data-nav="contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="ibtn" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="ibtn" href="#/wishlist" aria-label="My enquiry list"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9-9.5C2 7 4.5 4.5 7.5 4.5c2 0 3.6 1 4.5 2.6.9-1.6 2.5-2.6 4.5-2.6 3 0 5.5 2.5 4.5 6C19.5 15.4 12 20 12 20z"/></svg><span class="cnt" id="wCnt">0</span></a>
+    <button class="ibtn burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <button class="ibtn mclose" id="mclose" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <a href="#/">Home</a><a href="#/shop">Shop</a><a href="#/collections">Collections</a><a href="#/about">About</a><a href="#/wishlist">My List</a><a href="#/contact">Contact</a>
+  <a class="mwa" id="mwa" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a>
+</div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="brand" href="#/"><img src="assets/img/logo-light.png" alt="Memz Culture"></a>
+        <p style="max-width:340px">Fashion &amp; accessories in bold African prints. Kimono robes, kaftans, two-piece sets and statement earrings, made to measure.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="#/shop">All pieces</a></li><li><a href="#/shop?c=kimonos">Kimono Robes</a></li><li><a href="#/shop?c=dresses">Dresses &amp; Kaftans</a></li><li><a href="#/shop?c=sets">Two-Piece Sets</a></li><li><a href="#/shop?c=accessories">Accessories</a></li></ul></div>
+      <div><h4>Brand</h4><ul><li><a href="#/about">Our story</a></li><li><a href="#/collections">Collections</a></li><li><a href="#/wishlist">My list</a></li><li><a href="#/contact">Contact</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li>WhatsApp: <span class="sel" id="fphone"></span></li><li>Email: <a id="femail" href="#"></a></li><li><a id="fwa" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a></li><li><a href="#/contact">Send an enquiry</a></li></ul></div>
+    </div>
+    <div class="big-word" aria-hidden="true">Memz</div>
+    <div class="fbot"><span>© <span id="yr"></span> Memz Culture. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" target="_blank" rel="noopener" href="#" aria-label="Chat with Memz Culture on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<div class="scrim" id="scrim"></div>
+<div class="srch" id="search" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="srch-in">
+    <div class="srch-top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="sq" type="search" placeholder="Search kimono, kaftan, earrings…" autocomplete="off" aria-label="Search">
+      <button class="ibtn" id="closeSearch" aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sres" id="sres"></div>
+  </div>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js" defer></script>
+</body></html>
